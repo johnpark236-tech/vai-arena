@@ -1,5 +1,5 @@
 {
-  "date": "20261202",
+  "date": "20261203",
   "today": "holiday",
   "repaired": [],
   "repair_failed": {
@@ -9,5 +9,5 @@
     "KRX_ID/KRX_PW 미등록 — pykrx 사용 불가, 최근 1일 대체 수집(FDR)만 가능. 저장소 Settings → Secrets에 등록 필요"
   ],
   "ok": true,
-  "finished_at": "2026-12-02T20:17:46+09:00"
+  "finished_at": "2026-12-03T20:19:27+09:00"
 }
