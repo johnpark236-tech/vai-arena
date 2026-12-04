@@ -1,7 +1,9 @@
 {
-  "date": "20261204",
+  "date": "20261205",
   "today": "not_closed",
-  "repaired": [],
+  "repaired": [
+    "20261204"
+  ],
   "repair_failed": {
     "20261201": "20261201 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)"
   },
@@ -9,5 +11,5 @@
     "KRX_ID/KRX_PW 미등록 — pykrx 사용 불가, 최근 1일 대체 수집(FDR)만 가능. 저장소 Settings → Secrets에 등록 필요"
   ],
   "ok": true,
-  "finished_at": "2026-12-04T00:18:02+09:00"
+  "finished_at": "2026-12-05T02:52:55+09:00"
 }
