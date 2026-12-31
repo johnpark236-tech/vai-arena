@@ -1,16 +1,16 @@
 {
-  "date": "20261231",
+  "date": "20270101",
   "today": "not_closed",
   "repaired": [],
   "repair_failed": {
-    "20261201": "20261201 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)",
     "20261210": "20261210 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)",
     "20261214": "20261214 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)",
-    "20261225": "20261225 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)"
+    "20261225": "20261225 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)",
+    "20261231": "20261231 수집 실패: KRX_ID / KRX_PW 환경변수가 없습니다 (GitHub Secrets 확인)"
   },
   "notes": [
     "KRX_ID/KRX_PW 미등록 — pykrx 사용 불가, 최근 1일 대체 수집(FDR)만 가능. 저장소 Settings → Secrets에 등록 필요"
   ],
   "ok": true,
-  "finished_at": "2026-12-31T04:53:27+09:00"
+  "finished_at": "2027-01-01T02:06:17+09:00"
 }
